@@ -2696,7 +2696,7 @@
     {
       "id": "madd-munfasil.1",
       "hukum": "madd-munfasil",
-      "case": "[أَ ؤَ ئَ ءَ بَ تَ ثَ جَ حَ خَ دَ ذَ رَ زَ سَ شَ صَ ضَ طَ ظَ عَ غَ فَ قَ كَ لَ مَ نَ هَ وَ يَ ] + [ا ى الألف الخنجرية] + [أ إ ؤ ئ ء]",
+      "case": "[أَ ؤَ ئَ ءَ بَ تَ ثَ جَ حَ خَ دَ ذَ رَ زَ سَ شَ صَ ضَ طَ ظَ عَ غَ فَ قَ كَ لَ مَ نَ هَ وَ يَ ] + [ا ىا ى الألف الخنجرية] + [أ إ ؤ ئ ء]",
       "focus": [1, 1],
       "scope": "across-words",
       "status": "stable",
@@ -2706,6 +2706,11 @@
           "field": "case",
           "was": "[أَ ؤَ ئَ ءَ بَ تَ ثَ جَ حَ خَ دَ ذَ رَ زَ سَ شَ صَ ضَ طَ ظَ عَ غَ فَ قَ كَ لَ مَ نَ هَ وَ يَ ] + [ا ى الألف الخنجرية] + [أ ؤ ئ ء]",
           "reason": "The hamza group left out إ, so every المد المنفصل before a word that opens with hamza-below was missed: أَلَآ إِنَّهُمۡ، إِلَّآ إِبۡلِيسَ، يَٰبَنِيٓ إِسۡرَٰٓءِيلَ. In quran-ws/quran-text 529 places carry the maddah of this madd before such a word; none matched."
+        },
+        {
+          "field": "case",
+          "was": "[أَ ؤَ ئَ ءَ بَ تَ ثَ جَ حَ خَ دَ ذَ رَ زَ سَ شَ صَ ضَ طَ ظَ عَ غَ فَ قَ كَ لَ مَ نَ هَ وَ يَ ] + [ا ى الألف الخنجرية] + [أ إ ؤ ئ ء]",
+          "reason": "An alef maqsura carrying a superscript alef at the end of a word, before a word that opens with hamza, was never matched: normalisation turns the superscript alef into an alef, so the text reads alef maqsura + alef and the group's single alef maqsura was followed by a letter, not a mark. 332 places in the mushaf write this madd with its maddah (2:7, 2:29, 2:51 among them) and none was ruled munfasil; they carried only madd-tabee-kalimi.1. The alternative ىا is that normalised pair. Source: al-Muqaddimah al-Jazariyyah, bāb al-madd wa-l-qaṣr, «وجائزٌ إذا أتى منفصلا» — a madd letter ending one word with the hamza opening the next is munfasil whatever the madd letter's shape in the rasm."
         }
       ],
       "label": {
