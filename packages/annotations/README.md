@@ -1,6 +1,6 @@
 # @quran.ws/tajwid-annotations
 
-Precomputed tajweed annotations for the whole muṣḥaf: **154,718 spans** from
+Precomputed tajweed annotations for the whole muṣḥaf: **155,314 spans** from
 **171 rules**, across **6,235 of the 6,236 āyāt** of the riwāyah of
 **Ḥafṣ ʿan ʿĀṣim**.
 
